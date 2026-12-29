@@ -677,12 +677,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "b83888e09c19a07c454d8f704e065b5e86c36d4c"
+                "reference": "ec02922e836bf1a7245455bd9aa3b65e80f1ede9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/b83888e09c19a07c454d8f704e065b5e86c36d4c",
-                "reference": "b83888e09c19a07c454d8f704e065b5e86c36d4c",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/ec02922e836bf1a7245455bd9aa3b65e80f1ede9",
+                "reference": "ec02922e836bf1a7245455bd9aa3b65e80f1ede9",
                 "shasum": ""
             },
             "require": {
@@ -699,7 +699,7 @@
                 "theseer/tokenizer": "^2.0.1"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -753,8 +753,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-25T08:18:06+00:00",
-            "published-time": "2026-12-25T08:19:30+00:00"
+            "time": "2026-12-29T05:15:00+00:00",
+            "published-time": "2026-12-29T05:17:41+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
@@ -762,19 +762,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-file-iterator.git",
-                "reference": "5d865472573feeab34a25110d83bc50ff6f80ec9"
+                "reference": "8a018b095efee14b588a452a22c4c8875a1c9f83"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-file-iterator/zipball/5d865472573feeab34a25110d83bc50ff6f80ec9",
-                "reference": "5d865472573feeab34a25110d83bc50ff6f80ec9",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-file-iterator/zipball/8a018b095efee14b588a452a22c4c8875a1c9f83",
+                "reference": "8a018b095efee14b588a452a22c4c8875a1c9f83",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -823,8 +823,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:16:01+00:00",
-            "published-time": "2026-12-24T06:16:05+00:00"
+            "time": "2026-12-26T12:06:18+00:00",
+            "published-time": "2026-12-26T12:06:23+00:00"
         },
         {
             "name": "phpunit/php-invoker",
@@ -832,12 +832,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-invoker.git",
-                "reference": "828f6d5be6c6d0f2ab8a85fec0f3332b693ca21b"
+                "reference": "c6e825488dfb3139334b0ad79cdb7d512ee1604a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-invoker/zipball/828f6d5be6c6d0f2ab8a85fec0f3332b693ca21b",
-                "reference": "828f6d5be6c6d0f2ab8a85fec0f3332b693ca21b",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-invoker/zipball/c6e825488dfb3139334b0ad79cdb7d512ee1604a",
+                "reference": "c6e825488dfb3139334b0ad79cdb7d512ee1604a",
                 "shasum": ""
             },
             "require": {
@@ -845,7 +845,7 @@
             },
             "require-dev": {
                 "ext-pcntl": "*",
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "suggest": {
                 "ext-pcntl": "*"
@@ -896,8 +896,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:25:08+00:00",
-            "published-time": "2026-12-24T06:25:13+00:00"
+            "time": "2026-12-26T12:07:40+00:00",
+            "published-time": "2026-12-26T12:07:44+00:00"
         },
         {
             "name": "phpunit/php-text-template",
@@ -905,19 +905,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-text-template.git",
-                "reference": "eb8c1cfed747fff9578c9d9cd395847d233ac088"
+                "reference": "26bc0ee35485d7b3a18fbafddccb47329069fe4f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-text-template/zipball/eb8c1cfed747fff9578c9d9cd395847d233ac088",
-                "reference": "eb8c1cfed747fff9578c9d9cd395847d233ac088",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-text-template/zipball/26bc0ee35485d7b3a18fbafddccb47329069fe4f",
+                "reference": "26bc0ee35485d7b3a18fbafddccb47329069fe4f",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -965,8 +965,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:15:52+00:00",
-            "published-time": "2026-12-24T06:15:57+00:00"
+            "time": "2026-12-26T08:39:43+00:00",
+            "published-time": "2026-12-26T08:39:47+00:00"
         },
         {
             "name": "phpunit/php-timer",
@@ -974,19 +974,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-timer.git",
-                "reference": "554731bc2b40d0c9d15736ea50a87567783ca7f3"
+                "reference": "4125e47ef44c2dd72ca185dd1bf9d952bee7ec9a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-timer/zipball/554731bc2b40d0c9d15736ea50a87567783ca7f3",
-                "reference": "554731bc2b40d0c9d15736ea50a87567783ca7f3",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-timer/zipball/4125e47ef44c2dd72ca185dd1bf9d952bee7ec9a",
+                "reference": "4125e47ef44c2dd72ca185dd1bf9d952bee7ec9a",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1034,21 +1034,21 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:14:40+00:00",
-            "published-time": "2026-12-24T06:14:45+00:00"
+            "time": "2026-12-26T12:07:28+00:00",
+            "published-time": "2026-12-26T12:07:32+00:00"
         },
         {
             "name": "phpunit/phpunit",
-            "version": "12.5.51",
+            "version": "12.5.52",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "3f21adba3b275ccacd54111ec1e6137d73b7761d"
+                "reference": "01efeed9d1975fdc87d3c66ed67b59342c3c1609"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/3f21adba3b275ccacd54111ec1e6137d73b7761d",
-                "reference": "3f21adba3b275ccacd54111ec1e6137d73b7761d",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/01efeed9d1975fdc87d3c66ed67b59342c3c1609",
+                "reference": "01efeed9d1975fdc87d3c66ed67b59342c3c1609",
                 "shasum": ""
             },
             "require": {
@@ -1061,7 +1061,7 @@
                 "phar-io/manifest": "^2.0.4",
                 "phar-io/version": "^3.2.1",
                 "php": ">=8.3",
-                "phpunit/php-code-coverage": "^12.5.11",
+                "phpunit/php-code-coverage": "^12.5.12",
                 "phpunit/php-file-iterator": "^6.0.2",
                 "phpunit/php-invoker": "^6.0.0",
                 "phpunit/php-text-template": "^5.0.1",
@@ -1076,7 +1076,7 @@
                 "sebastian/recursion-context": "^7.0.1",
                 "sebastian/type": "^6.0.4",
                 "sebastian/version": "^6.0.2",
-                "staabm/side-effects-detector": "^1.0.5"
+                "staabm/side-effects-detector": "^1.0.6"
             },
             "bin": [
                 "phpunit"
@@ -1116,7 +1116,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.51"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.52"
             },
             "funding": [
                 {
@@ -1124,8 +1124,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-25T13:18:43+00:00",
-            "published-time": "2026-12-25T13:20:56+00:00"
+            "time": "2026-12-29T06:16:55+00:00",
+            "published-time": "2026-12-29T06:19:36+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -1133,19 +1133,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/cli-parser.git",
-                "reference": "846ab407a2a4ad452542431388c45a71722770b0"
+                "reference": "edb8bb78a1e2fd96b3693ba691aff4154ee5c1a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/cli-parser/zipball/846ab407a2a4ad452542431388c45a71722770b0",
-                "reference": "846ab407a2a4ad452542431388c45a71722770b0",
+                "url": "https://api.github.com/repos/sebastianbergmann/cli-parser/zipball/edb8bb78a1e2fd96b3693ba691aff4154ee5c1a2",
+                "reference": "edb8bb78a1e2fd96b3693ba691aff4154ee5c1a2",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1190,8 +1190,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-18T22:16:14+00:00",
-            "published-time": "2026-12-18T22:16:19+00:00"
+            "time": "2026-12-27T00:25:05+00:00",
+            "published-time": "2026-12-27T00:25:10+00:00"
         },
         {
             "name": "sebastian/comparator",
@@ -1199,12 +1199,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/comparator.git",
-                "reference": "ff6b32050f9beef71cd0d5c5f6fef67b17557c04"
+                "reference": "7dc267b1f5daf70a872b4c91c5b3d6ff0e3db16e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/comparator/zipball/ff6b32050f9beef71cd0d5c5f6fef67b17557c04",
-                "reference": "ff6b32050f9beef71cd0d5c5f6fef67b17557c04",
+                "url": "https://api.github.com/repos/sebastianbergmann/comparator/zipball/7dc267b1f5daf70a872b4c91c5b3d6ff0e3db16e",
+                "reference": "7dc267b1f5daf70a872b4c91c5b3d6ff0e3db16e",
                 "shasum": ""
             },
             "require": {
@@ -1215,7 +1215,7 @@
                 "sebastian/exporter": "^7.0.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "suggest": {
                 "ext-bcmath": "For comparing BcMath\\Number objects"
@@ -1279,8 +1279,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:17:15+00:00",
-            "published-time": "2026-12-24T06:17:20+00:00"
+            "time": "2026-12-26T12:09:05+00:00",
+            "published-time": "2026-12-26T12:09:10+00:00"
         },
         {
             "name": "sebastian/complexity",
@@ -1288,12 +1288,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/complexity.git",
-                "reference": "41bd987209ce165eaa79a69ad33c9821d2780070"
+                "reference": "a6fdc4408c1e98fadd8937aa63b49fe6858ccc33"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/complexity/zipball/41bd987209ce165eaa79a69ad33c9821d2780070",
-                "reference": "41bd987209ce165eaa79a69ad33c9821d2780070",
+                "url": "https://api.github.com/repos/sebastianbergmann/complexity/zipball/a6fdc4408c1e98fadd8937aa63b49fe6858ccc33",
+                "reference": "a6fdc4408c1e98fadd8937aa63b49fe6858ccc33",
                 "shasum": ""
             },
             "require": {
@@ -1301,7 +1301,7 @@
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1346,8 +1346,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:13:27+00:00",
-            "published-time": "2026-12-24T06:13:32+00:00"
+            "time": "2026-12-26T12:07:10+00:00",
+            "published-time": "2026-12-26T12:07:14+00:00"
         },
         {
             "name": "sebastian/diff",
@@ -1355,19 +1355,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/diff.git",
-                "reference": "06070e654dd00caa39bf56f2b0b0b16738d5506d"
+                "reference": "ca62c33191376465ffb5dbe9472fc397283cfe2c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/06070e654dd00caa39bf56f2b0b0b16738d5506d",
-                "reference": "06070e654dd00caa39bf56f2b0b0b16738d5506d",
+                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/ca62c33191376465ffb5dbe9472fc397283cfe2c",
+                "reference": "ca62c33191376465ffb5dbe9472fc397283cfe2c",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50",
+                "phpunit/phpunit": "^12.5.51",
                 "symfony/process": "^7.4.27"
             },
             "type": "library",
@@ -1422,8 +1422,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:12:11+00:00",
-            "published-time": "2026-12-24T06:12:16+00:00"
+            "time": "2026-12-26T12:07:45+00:00",
+            "published-time": "2026-12-26T12:07:50+00:00"
         },
         {
             "name": "sebastian/environment",
@@ -1431,19 +1431,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/environment.git",
-                "reference": "31a0c07eac12e3ae612e7e57b73988d72fb2e316"
+                "reference": "904e9c2faa6d593971c2da31b513aa8d57e7bd3e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/environment/zipball/31a0c07eac12e3ae612e7e57b73988d72fb2e316",
-                "reference": "31a0c07eac12e3ae612e7e57b73988d72fb2e316",
+                "url": "https://api.github.com/repos/sebastianbergmann/environment/zipball/904e9c2faa6d593971c2da31b513aa8d57e7bd3e",
+                "reference": "904e9c2faa6d593971c2da31b513aa8d57e7bd3e",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "suggest": {
                 "ext-posix": "*"
@@ -1495,8 +1495,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-18T22:30:39+00:00",
-            "published-time": "2026-12-18T22:30:44+00:00"
+            "time": "2026-12-27T00:24:08+00:00",
+            "published-time": "2026-12-27T00:24:13+00:00"
         },
         {
             "name": "sebastian/exporter",
@@ -1504,12 +1504,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/exporter.git",
-                "reference": "6dab402b9870ce59c48e4b053e197f893d924289"
+                "reference": "a5050fa954dc6033ea410305f4ee40f9e85508fe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/exporter/zipball/6dab402b9870ce59c48e4b053e197f893d924289",
-                "reference": "6dab402b9870ce59c48e4b053e197f893d924289",
+                "url": "https://api.github.com/repos/sebastianbergmann/exporter/zipball/a5050fa954dc6033ea410305f4ee40f9e85508fe",
+                "reference": "a5050fa954dc6033ea410305f4ee40f9e85508fe",
                 "shasum": ""
             },
             "require": {
@@ -1518,7 +1518,7 @@
                 "sebastian/recursion-context": "^7.0.1"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1582,8 +1582,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:17:25+00:00",
-            "published-time": "2026-12-24T06:17:30+00:00"
+            "time": "2026-12-26T08:37:00+00:00",
+            "published-time": "2026-12-26T08:37:05+00:00"
         },
         {
             "name": "sebastian/global-state",
@@ -1591,12 +1591,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/global-state.git",
-                "reference": "0a382ece2a977cf1b5a8af3751acc4f8aeb829fb"
+                "reference": "136724135e401fd7b3db979ef2b7cf2ea024f470"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/0a382ece2a977cf1b5a8af3751acc4f8aeb829fb",
-                "reference": "0a382ece2a977cf1b5a8af3751acc4f8aeb829fb",
+                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/136724135e401fd7b3db979ef2b7cf2ea024f470",
+                "reference": "136724135e401fd7b3db979ef2b7cf2ea024f470",
                 "shasum": ""
             },
             "require": {
@@ -1606,7 +1606,7 @@
             },
             "require-dev": {
                 "ext-dom": "*",
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1653,8 +1653,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-25T11:12:00+00:00",
-            "published-time": "2026-12-25T11:12:57+00:00"
+            "time": "2026-12-26T08:38:24+00:00",
+            "published-time": "2026-12-26T08:38:29+00:00"
         },
         {
             "name": "sebastian/lines-of-code",
@@ -1662,12 +1662,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/lines-of-code.git",
-                "reference": "79ff7481aed4ab17c719d770c6d55b9bdc1560e8"
+                "reference": "485df696c1194dc72bb4f8e11ba472d7970cb4d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/lines-of-code/zipball/79ff7481aed4ab17c719d770c6d55b9bdc1560e8",
-                "reference": "79ff7481aed4ab17c719d770c6d55b9bdc1560e8",
+                "url": "https://api.github.com/repos/sebastianbergmann/lines-of-code/zipball/485df696c1194dc72bb4f8e11ba472d7970cb4d5",
+                "reference": "485df696c1194dc72bb4f8e11ba472d7970cb4d5",
                 "shasum": ""
             },
             "require": {
@@ -1675,7 +1675,7 @@
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1720,8 +1720,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:14:40+00:00",
-            "published-time": "2026-12-24T06:14:45+00:00"
+            "time": "2026-12-26T12:05:45+00:00",
+            "published-time": "2026-12-26T12:05:49+00:00"
         },
         {
             "name": "sebastian/object-enumerator",
@@ -1729,12 +1729,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/object-enumerator.git",
-                "reference": "570967ec5036af7968fbed6590703f81e53ea4d7"
+                "reference": "d04053e695cb122f81e80c25b5c6df0af04d1604"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/object-enumerator/zipball/570967ec5036af7968fbed6590703f81e53ea4d7",
-                "reference": "570967ec5036af7968fbed6590703f81e53ea4d7",
+                "url": "https://api.github.com/repos/sebastianbergmann/object-enumerator/zipball/d04053e695cb122f81e80c25b5c6df0af04d1604",
+                "reference": "d04053e695cb122f81e80c25b5c6df0af04d1604",
                 "shasum": ""
             },
             "require": {
@@ -1743,7 +1743,7 @@
                 "sebastian/recursion-context": "^7.0.1"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1787,8 +1787,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-18T22:30:03+00:00",
-            "published-time": "2026-12-18T22:30:08+00:00"
+            "time": "2026-12-27T00:14:53+00:00",
+            "published-time": "2026-12-27T00:14:58+00:00"
         },
         {
             "name": "sebastian/object-reflector",
@@ -1796,19 +1796,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/object-reflector.git",
-                "reference": "5859aff8c6b215b4da7dc66a3877be97b3935142"
+                "reference": "b98b801e9fd0814c9317a60da5ae860e78834410"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/object-reflector/zipball/5859aff8c6b215b4da7dc66a3877be97b3935142",
-                "reference": "5859aff8c6b215b4da7dc66a3877be97b3935142",
+                "url": "https://api.github.com/repos/sebastianbergmann/object-reflector/zipball/b98b801e9fd0814c9317a60da5ae860e78834410",
+                "reference": "b98b801e9fd0814c9317a60da5ae860e78834410",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1852,8 +1852,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:25:11+00:00",
-            "published-time": "2026-12-24T06:25:15+00:00"
+            "time": "2026-12-26T08:39:33+00:00",
+            "published-time": "2026-12-26T08:39:38+00:00"
         },
         {
             "name": "sebastian/recursion-context",
@@ -1861,19 +1861,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/recursion-context.git",
-                "reference": "4c45df0c236b5bedcc6b87ed6197230435ccb6a7"
+                "reference": "77f442b21e274bb2686497861383930cc75121d1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/recursion-context/zipball/4c45df0c236b5bedcc6b87ed6197230435ccb6a7",
-                "reference": "4c45df0c236b5bedcc6b87ed6197230435ccb6a7",
+                "url": "https://api.github.com/repos/sebastianbergmann/recursion-context/zipball/77f442b21e274bb2686497861383930cc75121d1",
+                "reference": "77f442b21e274bb2686497861383930cc75121d1",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1925,8 +1925,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:25:07+00:00",
-            "published-time": "2026-12-24T06:25:12+00:00"
+            "time": "2026-12-26T08:39:28+00:00",
+            "published-time": "2026-12-26T08:39:33+00:00"
         },
         {
             "name": "sebastian/type",
@@ -1934,19 +1934,19 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/type.git",
-                "reference": "99929e7d19517e9a77de826adea9ce386ba87d7d"
+                "reference": "d18728a931b5dbcb2f42f4d1cd24ee5b9c9bb9f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/type/zipball/99929e7d19517e9a77de826adea9ce386ba87d7d",
-                "reference": "99929e7d19517e9a77de826adea9ce386ba87d7d",
+                "url": "https://api.github.com/repos/sebastianbergmann/type/zipball/d18728a931b5dbcb2f42f4d1cd24ee5b9c9bb9f2",
+                "reference": "d18728a931b5dbcb2f42f4d1cd24ee5b9c9bb9f2",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.50"
+                "phpunit/phpunit": "^12.5.51"
             },
             "type": "library",
             "extra": {
@@ -1991,8 +1991,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-24T06:17:33+00:00",
-            "published-time": "2026-12-24T06:17:37+00:00"
+            "time": "2026-12-26T08:38:30+00:00",
+            "published-time": "2026-12-26T08:38:34+00:00"
         },
         {
             "name": "sebastian/version",
@@ -2059,16 +2059,16 @@
         },
         {
             "name": "staabm/side-effects-detector",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/staabm/side-effects-detector.git",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163"
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/d8334211a140ce329c13726d4a715adbddd0a163",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
+                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/8436dff88fffa0ad10c9cb00adc79d2ce258032f",
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f",
                 "shasum": ""
             },
             "require": {
@@ -2077,11 +2077,10 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.6",
+                "phpstan/phpstan": "^2",
                 "phpunit/phpunit": "^9.6.21",
-                "symfony/var-dumper": "^5.4.43",
-                "tomasvotruba/type-coverage": "1.0.0",
-                "tomasvotruba/unused-public": "1.0.0"
+                "symfony/var-dumper": "^5.4.43|| ^6.0 || ^7.0 || ^8.0",
+                "tomasvotruba/unused-public": "^2"
             },
             "type": "library",
             "autoload": {
@@ -2099,7 +2098,7 @@
             ],
             "support": {
                 "issues": "https://github.com/staabm/side-effects-detector/issues",
-                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.5"
+                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.6"
             },
             "funding": [
                 {
@@ -2107,8 +2106,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00",
-            "published-time": "2024-10-20T05:09:39+00:00"
+            "time": "2026-12-21T06:49:43+00:00",
+            "published-time": "2026-12-21T06:50:45+00:00"
         },
         {
             "name": "theseer/tokenizer",
